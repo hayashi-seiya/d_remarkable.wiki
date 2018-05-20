@@ -26,6 +26,11 @@ docker-machine version 0.14.0, build 9ba6da9
 $ git clone git@github.com:hayashi-seiya/d_remarkable.git
 ```
 
+### 開発環境で使用する環境変数ファイルの用意
+```
+$ cp .envrc.dist .envrc
+```
+
 ### 一括セットアップコマンドを実行
 
 ```
