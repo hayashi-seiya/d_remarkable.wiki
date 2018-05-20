@@ -1,9 +1,24 @@
 # LocalSetup
 
 ## 開発環境構築
-### 事前準備
-- [Dockerが動く環境](https://docs.docker.com/docker-for-mac/)
+### 事前準備するもの
+- [Dockerが動く環境](https://docs.docker.com/docker-for-mac/install/)
   - ローカルマシン内に仮想環境を構築する
+
+#### docker
+上記リンクから、dockerをインストールしてください。  
+インストール後、以下コマンドでエラーがでなければ問題ないです。  
+(versionは以下に記載しているものと違くても問題ありません)
+```
+$ docker --version
+Docker version 18.03, build c97c6d6
+
+$ docker-compose --version
+docker-compose version 1.21.2, build 8dd22a9
+
+$ docker-machine --version
+docker-machine version 0.14.0, build 9ba6da9
+```
 
 ### clone
 
